@@ -1,2 +1,3 @@
 This is my GIt class 
 Class-1
+This is jenkins+git class
